@@ -1,0 +1,24 @@
+{
+  "name": "btkv-finai-360",
+  "private": true,
+  "version": "0.1.0",
+  "description": "BTKV-FinAI 360 — frontend-only interactive prototype (synthetic data). AFTECH Innovator Competition 2027, MedTech track.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/core.test.js"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
